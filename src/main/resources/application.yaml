@@ -1,0 +1,9 @@
+server:
+  port: 8086
+spring:
+  application:
+    name: traffic-management-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: umesh
